@@ -1,0 +1,5 @@
+fastapi==0.165.0
+fastapi-poe==0.0.83
+uvicorn==0.54.0
+httpx==0.28.1
+sse-starlette==3.7.0
